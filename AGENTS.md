@@ -19,6 +19,10 @@ Read the guide for the language before writing code; check package layout, namin
 - Java / Spring / Maven modules → `docs/guides/spring-boot-code-style.md`
 - Vue components, stores, views, styles → `docs/guides/vue-code-style.md`
 
+## Web 接口响应
+
+写接口、加错误码、改返回体之前读 `docs/guides/web-response-and-exception.md`。
+
 ## Commits
 
 Read `docs/guides/git-commit.md` before committing — type and scope tables; the format is Angular Conventional Commits.
